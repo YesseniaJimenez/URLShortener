@@ -1,0 +1,111 @@
+/* Converted styles to Tailwind CSS classes */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@reference "tailwindcss";
+
+.url-shortener {
+  @apply max-w-[700px] mx-auto p-8 text-center bg-white text-black;
+}
+
+.url-shortener h2 {
+  @apply text-3xl mb-12 text-black font-semibold;
+}
+
+.section {
+  @apply mb-12 p-8 bg-gray-100 rounded-xl border border-gray-200;
+}
+
+.section h3 {
+  @apply text-2xl mb-6 text-black font-medium;
+}
+
+.separator {
+  @apply h-0.5 bg-gradient-to-r from-transparent via-gray-300 to-transparent my-12 relative;
+}
+
+.separator::after {
+  @apply content-['○'] absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white text-gray-300 px-4 text-lg;
+}
+
+.url-form {
+  @apply mb-8;
+}
+
+.input-group {
+  @apply flex gap-4 items-center justify-center flex-wrap mb-4;
+}
+
+.url-input {
+  @apply flex-1 min-w-[300px] max-w-[450px] px-4 py-3 text-lg border-2 border-gray-300 rounded-lg bg-white text-black transition-colors duration-300;
+}
+
+.url-input:focus {
+  @apply outline-none border-blue-500 shadow-md;
+}
+
+.url-input:disabled {
+  @apply bg-gray-100 cursor-not-allowed;
+}
+
+.submit-btn {
+  @apply px-4 py-2 text-lg font-semibold bg-blue-500 text-white border-none rounded-lg cursor-pointer transition-all duration-300 min-w-[140px];
+}
+
+.submit-btn:hover:not(:disabled) {
+  @apply bg-blue-700 transform -translate-y-0.5 shadow-lg;
+}
+
+.submit-btn:disabled {
+  @apply bg-gray-600 cursor-not-allowed transform-none shadow-none;
+}
+
+.search-btn {
+  @apply px-4 py-2 text-lg font-semibold bg-teal-500 text-white border-none rounded-lg cursor-pointer transition-all duration-300 min-w-[160px];
+}
+
+.search-btn:hover:not(:disabled) {
+  @apply bg-teal-700 transform -translate-y-0.5 shadow-lg;
+}
+
+.search-btn:disabled {
+  @apply bg-gray-600 cursor-not-allowed transform-none shadow-none;
+}
+
+.error {
+  @apply my-4 p-4 bg-red-100 border border-red-200 rounded-lg text-red-800;
+}
+
+.message {
+  @apply my-4 p-4 bg-green-100 border border-green-200 rounded-lg text-green-800;
+}
+
+.result {
+  @apply mt-8 p-8 bg-white border-2 border-blue-500 rounded-xl text-black;
+}
+
+.result h3 {
+  @apply mb-4 text-black text-xl;
+}
+
+.shortened-url {
+  @apply flex gap-4 items-center justify-center flex-wrap;
+}
+
+.result-input {
+  @apply flex-1 min-w-[250px] max-w-[400px] px-4 py-3 text-base border-2 border-blue-500 rounded-lg bg-white text-black text-center font-medium;
+}
+
+.copy-btn {
+  @apply px-4 py-2 bg-green-500 text-white border-none rounded-lg font-semibold cursor-pointer transition-all duration-300;
+}
+
+.copy-btn:hover {
+  @apply bg-green-700 transform -translate-y-0.5 shadow-lg;
+}
+
+@media (max-width: 768px) {
+  .url-shortener {
+    @apply p-4;
+  }
+}
